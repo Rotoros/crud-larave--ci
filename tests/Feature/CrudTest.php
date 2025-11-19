@@ -58,5 +58,5 @@ class CrudTest extends TestCase
         $this->assertDatabaseMissing('products', [
             'id' => $product->id
         ]);
-    }
+    } 
 }
